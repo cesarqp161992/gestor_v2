@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\MODULES\Siga.Modules.AccessControl\Siga.Modules.AccessControl.csproj" />
+    <ProjectReference Include="..\..\MODULES\Siga.Modules.Notifications\Siga.Modules.Notifications.csproj" />
   </ItemGroup>
 
 </Project>

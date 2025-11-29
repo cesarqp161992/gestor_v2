@@ -1,4 +1,5 @@
 using Siga.Modules.AccessControl.Infrastructure;
+using Siga.Modules.Notifications.Infrastructure.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,9 @@ builder.Services.AddSwaggerGen();
 
 // Register the AccessControl module
 builder.Services.AddAccessControlModule(builder.Configuration);
+
+// Register the Notifications module
+builder.Services.AddNotificationsModule();
 
 var app = builder.Build();
 
