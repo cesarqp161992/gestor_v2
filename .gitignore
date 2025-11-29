@@ -1,0 +1,24 @@
+# Dependencies
+**/[Bb]in/
+**/[Oo]bj/
+
+# User-specific files
+*.rsuser
+*.user
+*.suo
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+Build/
+bld/
+
+# Don't trace dlls
+*.dll
+*.exe
+
+# Rider
+.idea/
