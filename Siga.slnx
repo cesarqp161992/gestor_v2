@@ -5,6 +5,7 @@
   </Folder>
   <Folder Name="/MODULES/">
     <Project Path="MODULES/Siga.Modules.AccessControl/Siga.Modules.AccessControl.csproj" />
+    <Project Path="MODULES/Siga.Modules.Notifications/Siga.Modules.Notifications.csproj" />
   </Folder>
   <Folder Name="/SHARED/">
     <Project Path="SHARED/Siga.Shared.Kernel/Siga.Shared.Kernel.csproj" />
