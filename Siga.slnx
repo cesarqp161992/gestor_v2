@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/HOSTS/">
+    <Project Path="HOSTS/Siga.API/Siga.API.csproj" />
+    <Project Path="HOSTS/Siga.Worker/Siga.Worker.csproj" />
+  </Folder>
+  <Folder Name="/MODULES/">
+    <Project Path="MODULES/Siga.Modules.AccessControl/Siga.Modules.AccessControl.csproj" />
+  </Folder>
+  <Folder Name="/SHARED/">
+    <Project Path="SHARED/Siga.Shared.Kernel/Siga.Shared.Kernel.csproj" />
+  </Folder>
+</Solution>
